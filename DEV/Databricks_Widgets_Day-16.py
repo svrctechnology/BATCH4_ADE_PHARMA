@@ -28,11 +28,6 @@ dbutils.widgets.help()
 
 # COMMAND ----------
 
-# MAGIC %md
-# MAGIC ## 1. Text widget
-
-# COMMAND ----------
-
 # dbutils.widgets.text(name, defaultValue, label)
 dbutils.widgets.text("student_name", "svrc", "Student Name_label")
 name = dbutils.widgets.get("student_name")
