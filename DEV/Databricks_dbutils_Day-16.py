@@ -1,6 +1,6 @@
 # Databricks notebook source
 # MAGIC %md
-# MAGIC ### `dbutils` — 
+# MAGIC ### `dbutils` 
 # MAGIC
 # MAGIC
 # MAGIC `dbutils` is a built-in utility object available in every Databricks notebook and job (no import needed).
@@ -375,3 +375,7 @@ dbutils.data.summarize(df)
 
 dbutils.jobs.help()
 dbutils.secrets.help()
+
+# COMMAND ----------
+
+Print('The notebook is completed')
